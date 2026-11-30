@@ -1,0 +1,34 @@
+cabal-version:      3.0
+name:               lab1
+version:            0.1.0.0
+build-type:         Simple
+
+executable lab1
+    main-is:          Main.hs
+    other-modules:    Types,
+                      Values,
+                      Entity,
+                      User,
+                      Computer,
+                      License,
+                      Software,
+                      Distribution,
+                      Installation,
+                      UsageLog,
+                      Reports,
+                      Input,
+                      Forms,
+                      TableMenu,
+                      ReportsMenu,
+                      UI
+    hs-source-dirs:   app,
+                      app/data,
+                      app/db,
+                      app/instances,
+                      app/ui
+    build-depends:    base,
+                      mysql-haskell,
+                      io-streams,
+                      text,
+                      time
+    default-language: Haskell2010
