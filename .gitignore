@@ -1,0 +1,12 @@
+# cabal build output
+dist-newstyle/
+
+# ghc build output
+*.o
+*.hi
+*.dyn_o
+*.dyn_hi
+*.exe
+
+# files the programs create
+output.txt
