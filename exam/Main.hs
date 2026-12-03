@@ -38,9 +38,9 @@ processColumn column
     (maxIndex, minIndex) = findMaxMin column
     startIndex = min maxIndex minIndex
     endIndex   = max maxIndex minIndex
-    before = take (startIndex + 1) column                                 -- до першого з них включно
-    middle = take (endIndex - startIndex - 1) (drop (startIndex + 1) column) -- елементи між max і min
-    after  = drop endIndex column                                         -- від другого включно
+    before = take (startIndex + 1) column                                 
+    middle = take (endIndex - startIndex - 1) (drop (startIndex + 1) column)
+    after  = drop endIndex column
 
 getColumn :: Int -> [[Int]] -> [Int]
 getColumn colIndex rows = [row !! colIndex | row <- rows]
